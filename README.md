@@ -6,3 +6,4 @@ ML engineer. PyTorch, computer vision, MLOps.
 - Open to collaboration on interesting projects
 - Currently learning new technologies
 
+
