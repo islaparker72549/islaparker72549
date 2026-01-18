@@ -7,3 +7,4 @@ ML engineer. PyTorch, computer vision, MLOps.
 - Currently learning new technologies
 
 
+
